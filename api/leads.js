@@ -382,7 +382,7 @@ function splitLeadName(fullName) {
 // Comments field: qualifiers first so the sales team sees Broker or Buyer at a glance.
 function salesforceDescription({ message, clientType, sourcePage }) {
   return [
-    clientType ? `Client type: ${clientType}` : "",
+    `Client type: ${clientType}`,
     sourcePage ? `Page: ${sourcePage}` : "",
     (message || "").trim(),
   ]
@@ -594,6 +594,7 @@ module.exports = async function handler(req, res) {
   if (phone.replace(/\D/g, "").length < 8) {
     return res.status(400).json({ ok: false, message: "Please enter a valid phone number." });
   }
+  if (!clientType) return res.status(400).json({ ok: false, message: "Please choose broker or buyer." });
 
   try {
     const result = await persistLead({
