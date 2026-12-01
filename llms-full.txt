@@ -1,6 +1,6 @@
 # The Grounds by Aldar (full)
 
-> Independent marketing site at thegrounds.ae for The Grounds by Aldar, a vitality-led master community in Dubai Silicon Oasis (DSO), developed by Aldar with Dubai Holding. Approximately 1,800 homes: 3 and 4 bed townhouses, twin villas and villas. Guide starting price AED 2.85M (3-bed townhouse). Expected sales launch December 2026.
+> Independent marketing site at thegrounds.ae for The Grounds by Aldar, a vitality-led master community in Dubai Silicon Oasis (DSO), developed by Aldar with Dubai Holding. Approximately 1,800 homes: 3 and 4 bed townhouses, twin villas and villas. Guide starting price AED 2.65M (3-bed townhouse). Expected sales launch December 2026.
 
 ## About this site
 
@@ -34,27 +34,29 @@ Submissions should include HTML pages, both sitemaps, llms files, and primary im
 
 ## Guide prices (indicative)
 
-| Home | Guide from (AED) |
-|------|------------------|
-| 3-bedroom townhouse | 2,850,000 |
-| 4-bedroom townhouse | 3,500,000 |
-| 4-bedroom twin villa | 3,950,000 |
-| 3-bedroom villa | 4,100,000 |
-| 4-bedroom villa | 4,800,000 to 4,900,000 |
+| Home | Units | BUA | Plot | Guide from (AED) |
+|------|-------|-----|------|------------------|
+| 3-bedroom townhouse | 634 | 198 sqm (2,131 sq. ft.) | 150 sqm (1,615 sq. ft.) | 2,650,000 |
+| 4-bedroom townhouse | 312 | 245 sqm (2,637 sq. ft.) | 220 sqm (2,368 sq. ft.) | 3,400,000 |
+| 3-bedroom villa | 18 | 282 sqm (3,035 sq. ft.) | 322 sqm (3,466 sq. ft.) | 4,250,000 |
+| 4-bedroom twin villa | 96 | 300 sqm (3,229 sq. ft.) | 276 sqm (2,971 sq. ft.) | 4,500,000 |
+| 4-bedroom villa | 21 | 330 sqm (3,552 sq. ft.) | 368 sqm (3,961 sq. ft.) | 5,000,000 |
 
-Entry price per sq. ft.: about AED 1,400 (3-bedroom townhouse, about 2,040 sq. ft.). Townhouse areas: about 2,040 sq. ft. (3 bed) and 2,200 sq. ft. (4 bed). Villa areas are released at launch.
+Entry price per sq. ft.: about AED 1,250 (3-bedroom townhouse, about 2,131 sq. ft.). Areas are approximate built-up areas (BUA).
+
+Service charge (quoted): AED 5.97 per sq. ft. in year 1, AED 6.09 per sq. ft. in year 2.
 
 ## Payment plan (quoted ahead of launch)
 
-5% on booking, 45% during construction, 50% on handover. Exact schedule confirmed by Aldar in the sale agreement. No post-handover plan announced. Dubai Land Department fee generally 4% of the price; Oqood registration fee applies.
+60/40 with a 5% down payment: 5% on booking, 55% during construction, 40% on handover. Exact schedule confirmed by Aldar in the sale agreement. No post-handover plan announced. Dubai Land Department fee generally 4% of the price; Oqood registration fee applies.
 
-| Home | Guide price | 5% booking | 45% construction | 50% handover |
+| Home | Guide price | 5% booking | 55% construction | 40% handover |
 |------|-------------|------------|------------------|--------------|
-| 3-bedroom townhouse | AED 2,850,000 | AED 142,500 | AED 1,282,500 | AED 1,425,000 |
-| 4-bedroom townhouse | AED 3,500,000 | AED 175,000 | AED 1,575,000 | AED 1,750,000 |
-| 4-bedroom twin villa | AED 3,950,000 | AED 197,500 | AED 1,777,500 | AED 1,975,000 |
-| 3-bedroom villa | AED 4,100,000 | AED 205,000 | AED 1,845,000 | AED 2,050,000 |
-| 4-bedroom villa | AED 4,800,000 | AED 240,000 | AED 2,160,000 | AED 2,400,000 |
+| 3-bedroom townhouse | AED 2,650,000 | AED 132,500 | AED 1,457,500 | AED 1,060,000 |
+| 4-bedroom townhouse | AED 3,400,000 | AED 170,000 | AED 1,870,000 | AED 1,360,000 |
+| 3-bedroom villa | AED 4,250,000 | AED 212,500 | AED 2,337,500 | AED 1,700,000 |
+| 4-bedroom twin villa | AED 4,500,000 | AED 225,000 | AED 2,475,000 | AED 1,800,000 |
+| 4-bedroom villa | AED 5,000,000 | AED 250,000 | AED 2,750,000 | AED 2,000,000 |
 
 ## Key facts
 
@@ -63,6 +65,7 @@ Entry price per sq. ft.: about AED 1,400 (3-bedroom townhouse, about 2,040 sq. f
 - Homes: about 1,800 townhouses, twin villas and standalone villas
 - Expected sales launch: first week of December 2026
 - Indicated completion: Q2 2030
+- Amenities (quoted): hospital, 2 schools, 60+ retail and F&B outlets, central green park, neighbourhood parks, skate parks, 18 km of walking tracks, 12 km of cycle tracks, sports courts, games and social spaces, climbing walls, 2 signature clubhouses, gym, pool, spinning room, meditation spaces, social and work spaces, dining, night trails, moon gardens
 
 ## Media catalog
 
