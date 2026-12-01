@@ -379,7 +379,18 @@ function splitLeadName(fullName) {
   return { first_name: parts[0], last_name: parts.slice(1).join(" ") };
 }
 
-async function submitSalesforceWebToLead({ fullName, email, phone, message, projectName, inquiryType }) {
+// Comments field: qualifiers first so the sales team sees Broker or Buyer at a glance.
+function salesforceDescription({ message, clientType, sourcePage }) {
+  return [
+    clientType ? `Client type: ${clientType}` : "",
+    sourcePage ? `Page: ${sourcePage}` : "",
+    (message || "").trim(),
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+async function submitSalesforceWebToLead({ fullName, email, phone, message, projectName, inquiryType, clientType, sourcePage }) {
   const { first_name, last_name } = splitLeadName(fullName);
   const body = new URLSearchParams({
     oid: ORG_ID,
@@ -389,7 +400,7 @@ async function submitSalesforceWebToLead({ fullName, email, phone, message, proj
     email,
     phone,
     inquirytype: (inquiryType || "").trim() || "SEO",
-    "00N8d00000CuTOC": message,
+    "00N8d00000CuTOC": salesforceDescription({ message, clientType, sourcePage }),
     "00N8d00000Gasko": projectName, // form title
     "00N8d00000GYUyy": "Fresh Lead",
     "00N8d00000KNUyv": projectName, // project label
@@ -493,6 +504,8 @@ async function persistLead(input) {
       message: input.message,
       projectName: PROJECT.name,
       inquiryType: input.inquiryType,
+      clientType: input.clientType,
+      sourcePage: input.sourcePage,
     }),
   ]);
 
