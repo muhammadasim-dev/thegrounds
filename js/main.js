@@ -127,10 +127,10 @@ document.documentElement.classList.add("js");
       '<input name="phone" type="tel" class="phone-number" autocomplete="tel-national" inputmode="tel" required placeholder="50 123 4567">' +
       "</span></label>" +
       '<fieldset class="role-field"><legend>I am a</legend>' +
-      '<input type="hidden" name="role" value="buyer" data-role-input>' +
+      '<input type="hidden" name="role" value="" data-role-input>' +
       '<span class="role-toggle" role="group" aria-label="I am a">' +
-      '<button type="button" class="role-toggle__btn" data-role-pick="broker">Broker</button>' +
-      '<button type="button" class="role-toggle__btn is-active" data-role-pick="buyer" aria-pressed="true">Buyer</button>' +
+      '<button type="button" class="role-toggle__btn" data-role-pick="broker" aria-pressed="false">Broker</button>' +
+      '<button type="button" class="role-toggle__btn" data-role-pick="buyer" aria-pressed="false">Buyer</button>' +
       "</span></fieldset>" +
       '<label class="field"><span>Message</span><textarea name="message" rows="2">' +
       defaultMessage +
@@ -278,11 +278,10 @@ document.documentElement.classList.add("js");
     var message = form.querySelector('textarea[name="message"]');
     if (message) message.value = defaultMessage;
     var roleInput = form.querySelector("[data-role-input]");
-    if (roleInput) roleInput.value = "buyer";
+    if (roleInput) roleInput.value = "";
     form.querySelectorAll("[data-role-pick]").forEach(function (btn) {
-      var buyer = btn.getAttribute("data-role-pick") === "buyer";
-      btn.classList.toggle("is-active", buyer);
-      btn.setAttribute("aria-pressed", buyer ? "true" : "false");
+      btn.classList.remove("is-active");
+      btn.setAttribute("aria-pressed", "false");
     });
   }
 
