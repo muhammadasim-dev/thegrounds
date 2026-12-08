@@ -67,6 +67,14 @@ Source: Aldar’s 99-page Phase 1 launch brochure. Every page was rewritten from
 - **Added:** all 10 floor plan drawings, room dimensions, drive-time table, service charges by home, interior schemes, façade styles, 69 new WebP images from the brochure and the supplied renders (max 1600 px), and Residence schema with five SingleFamilyResidence entries.
 - **Flag:** the brochure's Aldar page says "Entry from AED 2.7M" while its price table says AED 2,650,000. The site uses the table.
 
+## Keyword coverage audit (8 December 2026)
+
+Checked the live SERP for "the grounds by aldar" and related queries. Ranking pages are broker listings (famproperties, luxhabitat, metropolitan, offplan-dubai, opr). They quote conflicting prices (AED 2.8M, 2.9M), plans (5/45/50, 60/40) and handover (Q2 2030, Dec 2030). This site is the only one carrying the brochure's 2,650,000 price table, GSA, service charges and floor plans.
+
+Fixed gaps: "the grounds aldar" and "aldar the grounds" variants (home FAQ; price list, payment plan and brochure H2s), "the grounds dubai silicon oasis" (home), handover FAQ (home, payment plan), investment and Golden Visa FAQ (home), "master plan" spelling, "off-plan" and "new launch" on home. Inbound body links to /location/ and /brochure/ raised from 2 to 5 each.
+
+Not covered on purpose: rental yield and ROI figures (none published, none invented); reviews.
+
 ## Still open
 
 1. **Vercel environment variables** for the thegrounds project, using the same names as offplanproject.ae: `RESEND_API_KEY`, `RESEND_FROM` and `LEAD_TO_EMAIL` (the inbox; with the Resend sandbox sender it must be the Resend login email). These are required for the inbox email. Optionally add `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. Until then, leads go to Salesforce only.
