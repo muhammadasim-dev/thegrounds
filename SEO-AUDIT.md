@@ -18,10 +18,12 @@ No search volumes are given. None are invented. Once Search Console has 4 to 6 w
 | `/` (pillar) | the grounds by aldar | the grounds aldar, the grounds dubai, the grounds dubai silicon oasis, aldar dubai silicon oasis, aldar dubai holding new launch, vitality community dubai | Entity / navigational |
 | `/townhouses/` | the grounds townhouses | aldar townhouses dubai silicon oasis, 3 bedroom townhouse dubai silicon oasis, 4 bedroom townhouse the grounds | Commercial |
 | `/villas/` | the grounds villas | aldar villas dubai, twin villa dubai silicon oasis, 4 bedroom villa dubai silicon oasis | Commercial |
-| `/location/` | the grounds location | where is the grounds by aldar, the grounds dubai silicon oasis location, dubai silicon oasis metro station | Informational |
+| `/amenities/` | the grounds amenities | vital house the grounds, the grounds life club, the grounds trails, vitality community dubai amenities | Informational |
+| `/masterplan/` | the grounds masterplan | the grounds phase 1, the grounds aldar master plan, arden the grounds | Informational |
+| `/location/` | the grounds location | where is the grounds by aldar, the grounds dubai silicon oasis location, the grounds nad al sheba, the grounds metro station | Informational |
 | `/price-list/` | the grounds aldar price list | the grounds by aldar price, the grounds starting price, the grounds price per sq ft | Commercial |
-| `/payment-plan/` | the grounds payment plan | the grounds aldar payment plan, 5/45/50 payment plan, the grounds booking amount | Commercial |
-| `/brochure/` | the grounds aldar brochure | the grounds brochure pdf | Document (gated) |
+| `/payment-plan/` | the grounds payment plan | the grounds aldar payment plan, 60/40 payment plan, the grounds booking amount | Commercial |
+| `/brochure/` | the grounds aldar brochure | the grounds brochure pdf, the grounds interiors | Document (gated) |
 | `/floor-plans/` | the grounds floor plans | the grounds townhouse floor plan, the grounds villa sizes | Document (gated) |
 
 Silo rules:
@@ -56,10 +58,19 @@ Silo rules:
 - **Privacy:** Added `/privacy-policy/` (`noindex`, kept out of the sitemap). The footer and the form link to it.
 - **Hero image:** `home_banner-960.webp` (130 KB) and `home_banner-1600.webp` (294 KB) are served with `srcset` and a matching preload. The 2880 px original is kept for OG and Google Images.
 
+## Official brochure update (8 December 2026)
+
+Source: Aldar’s 99-page Phase 1 launch brochure. Every page was rewritten from it, and two spokes were added.
+
+- **New spokes:** `/amenities/` (Vital House, Life Club, trails, sports, play, Night Trails) and `/masterplan/` (destination facts, landscape zones, 15-minute plan, Phase 1, eastern corridor). Both are in the header nav, footer and sitemap, and are linked from body copy on home, location, price list and brochure.
+- **Corrected facts:** about 1,800 homes became almost 12,000 in the masterplan and 1,081 in Phase 1. Townhouse and villa areas are now GSA from the brochure (2,121, 2,642, 3,232, 3,039 and 3,553 sq. ft.). The cycle track figure is 11 km, not 12. The location is D54 opposite Nad Al Sheba, near DSO rather than in it, with access from Al Awir Road and Dubai to Al Ain Road. The Blue Line station is Dubai International City 2 and 3, a 400 m walk. The Q2 2030 completion date was removed because it is not in the brochure.
+- **Added:** all 10 floor plan drawings, room dimensions, drive-time table, service charges by home, interior schemes, façade styles, 69 new WebP images from the brochure and the supplied renders (max 1600 px), and Residence schema with five SingleFamilyResidence entries.
+- **Flag:** the brochure's Aldar page says "Entry from AED 2.7M" while its price table says AED 2,650,000. The site uses the table.
+
 ## Still open
 
 1. **Vercel environment variables** for the thegrounds project, using the same names as offplanproject.ae: `RESEND_API_KEY`, `RESEND_FROM` and `LEAD_TO_EMAIL` (the inbox; with the Resend sandbox sender it must be the Resend login email). These are required for the inbox email. Optionally add `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. Until then, leads go to Salesforce only.
 2. **Privacy policy entity:** add the operating company name, RERA ORN and a contact email once confirmed.
-3. **After the launch documents are out** (first week of December 2026), replace guide prices with the official price list, add villa areas, the site plan and drive times. Then rerun the build and IndexNow.
-4. **Search Console and Bing Webmaster Tools:** verify the domain, submit `sitemap-index.xml` and request indexing for the 8 URLs.
+3. **Done 8 December 2026:** official brochure data is live (see below). Deploy, then run IndexNow so the two new URLs and the corrected pages are recrawled.
+4. **Search Console and Bing Webmaster Tools:** verify the domain, submit `sitemap-index.xml` and request indexing for the 10 URLs.
 5. **GTM:** if any tag used the `enquire_phone` variable, update it. Point conversion tags at `generate_lead`.

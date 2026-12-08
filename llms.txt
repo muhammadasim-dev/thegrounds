@@ -1,19 +1,21 @@
 # The Grounds by Aldar
 
-> Dubai’s first vitality community in Dubai Silicon Oasis. Independent launch site for 3 and 4 bedroom townhouses and villas by Aldar and Dubai Holding. Guide price from AED 2.65M; sales launch expected December 2026.
+> Dubai’s first vitality community, by Aldar with Dubai Holding, on Sheikh Zayed bin Hamdan Al Nahyan Street (D54) opposite Nad Al Sheba, 5 minutes from Dubai Silicon Oasis. Independent site for the Phase 1 townhouses and villas: 1,081 homes from AED 2.65M, 60/40 payment plan with 5% down.
 
-Prices, areas and payment schedules are indicative until Aldar publishes official sales documents. Register interest via the popup form on any page; it does not reserve a home.
+Figures are taken from Aldar’s Phase 1 launch brochure. Availability and the final price of each home are confirmed in the sale agreement. Register interest via the popup form on any page; it does not reserve a home.
 
 ## Pages
 
-- [The Grounds by Aldar](https://thegrounds.ae/): Overview of the vitality community in Dubai Silicon Oasis, home types, amenities and launch timeline.
-- [Townhouses](https://thegrounds.ae/townhouses/): 3 and 4 bedroom townhouses, about 2,131 and 2,637 sq. ft., from AED 2.65M.
-- [Villas](https://thegrounds.ae/villas/): 3 and 4 bedroom standalone villas from AED 4.25M and 4 bedroom twin villas from AED 4.5M.
-- [Location](https://thegrounds.ae/location/): Where The Grounds is in Dubai Silicon Oasis, roads, Academic City and the 2029 Blue Line station.
-- [Price list](https://thegrounds.ae/price-list/): Guide starting prices for all five home types and price per sq. ft. at entry.
-- [Payment plan](https://thegrounds.ae/payment-plan/): The quoted 60/40 plan with worked amounts per home, DLD and Oqood fees, escrow.
-- [Brochure](https://thegrounds.ae/brochure/): Register for The Grounds brochure PDF, sent when Aldar releases it at launch.
-- [Floor plans](https://thegrounds.ae/floor-plans/): Register for townhouse and villa floor plans, sent as PDFs at launch.
+- [The Grounds by Aldar](https://thegrounds.ae/): Overview: vitality concept, Phase 1 homes, Vital House and Life Club, masterplan facts, location and Aldar in Dubai.
+- [Townhouses](https://thegrounds.ae/townhouses/): 3 bed (2,121 sq. ft. GSA, AED 2.65M) and 4 bed (2,642 sq. ft., AED 3.4M) townhouses, floor plans, four façade styles.
+- [Villas](https://thegrounds.ae/villas/): 4 bed twin villa (3,232 sq. ft., AED 4.5M), 3 bed villa (3,039 sq. ft., AED 4.25M) and 4 bed villa (3,553 sq. ft., AED 5M), with plans.
+- [Amenities](https://thegrounds.ae/amenities/): Vital House, Life Club, 4, 6 and 8 km trails, 11 km of cycle tracks, sports courts, children’s play and Night Trails.
+- [Masterplan](https://thegrounds.ae/masterplan/): Nearly 4M sqm, almost 12,000 homes, AED 34B GDV, landscape zones, 15-minute community and Phase 1.
+- [Location](https://thegrounds.ae/location/): D54 opposite Nad Al Sheba, drive times, Al Awir and Al Ain roads, planned Blue Line station 400 m away.
+- [Price list](https://thegrounds.ae/price-list/): Phase 1 starting prices with GSA, plot, units, price per sq. ft. and service charges.
+- [Payment plan](https://thegrounds.ae/payment-plan/): 60/40 with 5% down, worked amounts per home, DLD and Oqood fees.
+- [Brochure](https://thegrounds.ae/brochure/): What the 99-page brochure covers, Light and Dark interior schemes, façade palettes; PDF sent on registration.
+- [Floor plans](https://thegrounds.ae/floor-plans/): Ground and first floor plans for all five Phase 1 home types.
 
 ## Crawling & discovery
 
@@ -21,4 +23,4 @@ Prices, areas and payment schedules are indicative until Aldar publishes officia
 - [Page sitemap](https://thegrounds.ae/sitemap.xml): HTML URLs for the site.
 - [Image sitemap](https://thegrounds.ae/sitemap-images.xml): Images with titles and captions per page.
 - [Image map JSON](https://thegrounds.ae/images-map.json): Machine-readable media catalog (URLs, alt text, page associations).
-- [LLM full guide](https://thegrounds.ae/llms-full.txt): Extended notes, media list and IndexNow details.
+- [LLM full guide](https://thegrounds.ae/llms-full.txt): Extended facts, tables and IndexNow details.

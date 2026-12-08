@@ -1353,3 +1353,39 @@ body.nav-open .float-cta { opacity: 0; pointer-events: none; }
   .unit-card:hover { transform: none; }
   .unit-card:hover .unit-media img { transform: none; }
 }
+
+/* Official launch content: façade galleries, floor plans, maps (December 2026) */
+.gallery.wide img { aspect-ratio: 2 / 1; }
+.gallery.two { grid-template-columns: 1fr 1fr; }
+.frame img.contain, .gallery img.contain {
+  object-fit: contain;
+  background: #fff;
+}
+.plan-set {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+.plan-set figure {
+  margin: 0;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.plan-set img { display: block; width: 100%; height: auto; }
+.plan-set figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--ink-soft); }
+.plan-block + .plan-block { margin-top: 3rem; }
+.plan-block .tick { margin-top: 1rem; }
+.facts { columns: 2; column-gap: 2rem; padding: 0; list-style: none; }
+.facts li { break-inside: avoid; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+.facts strong { display: block; font-family: var(--serif); font-size: 1.35rem; color: var(--ink); }
+@media (min-width: 981px) and (max-width: 1240px) {
+  .site-nav { gap: 0.95rem; }
+  .site-nav a { font-size: 0.86rem; }
+}
+@media (max-width: 760px) {
+  .plan-set, .gallery.two { grid-template-columns: 1fr; }
+  .facts { columns: 1; }
+}

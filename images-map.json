@@ -1,6 +1,6 @@
 {
   "site": "https://thegrounds.ae",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "sitemaps": {
     "index": "https://thegrounds.ae/sitemap-index.xml",
     "pages": "https://thegrounds.ae/sitemap.xml",
@@ -14,176 +14,621 @@
       "pages": [
         "/"
       ],
-      "alt": "Aerial view of the walking and running track through the gardens at The Grounds by Aldar, Dubai Silicon Oasis."
+      "alt": "Aerial view of the walking and running track through the gardens at The Grounds by Aldar."
     },
     {
-      "url": "https://thegrounds.ae/assets/grounds-landscape-stream.webp",
-      "file": "grounds-landscape-stream.webp",
+      "url": "https://thegrounds.ae/assets/life-club-aerial-dusk.webp",
+      "file": "life-club-aerial-dusk.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/amenities/",
+        "/brochure/"
+      ],
+      "alt": "The Life Club, its pools and the surrounding homes at The Grounds by Aldar at dusk, with the Dubai skyline on the horizon."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/cycling-past-townhouses.webp",
+      "file": "cycling-past-townhouses.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/amenities/",
+        "/payment-plan/"
+      ],
+      "alt": "Three cyclists on a tree-lined track past townhouses at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/recovery-yoga-studio.webp",
+      "file": "recovery-yoga-studio.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/amenities/"
+      ],
+      "alt": "Residents in a sunlit yoga and meditation studio at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/nature-park-walk.webp",
+      "file": "nature-park-walk.webp",
+      "type": "image/webp",
+      "pages": [
+        "/"
+      ],
+      "alt": "People walking along a curving garden path past lawns and trees at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/connection-friends-park.webp",
+      "file": "connection-friends-park.webp",
+      "type": "image/webp",
+      "pages": [
+        "/"
+      ],
+      "alt": "Friends laughing on a park path in front of the Vital House at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/play-scooters-school.webp",
+      "file": "play-scooters-school.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/amenities/"
+      ],
+      "alt": "Two school children riding scooters along a park path at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/night-trails-boardwalk.webp",
+      "file": "night-trails-boardwalk.webp",
+      "type": "image/webp",
+      "pages": [
+        "/"
+      ],
+      "alt": "Runners on a lit boardwalk through trees on the Night Trails at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/vital-house-aerial-night.webp",
+      "file": "vital-house-aerial-night.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/amenities/",
+        "/brochure/"
+      ],
+      "alt": "The Vital House at night with leaf-shaped roofs, pools and sun loungers, Burj Khalifa on the skyline, at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/masterplan-aerial-oblique.webp",
+      "file": "masterplan-aerial-oblique.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/masterplan/"
+      ],
+      "alt": "Aerial render of The Grounds by Aldar masterplan: rows of townhouses and villas around green corridors, with the mixed-use district beyond."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-interlock-front-facade.webp",
+      "file": "townhouse-interlock-front-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/townhouses/"
+      ],
+      "alt": "Row of four townhouses with the Interlock front façade and covered parking at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/twin-villa-dynamic-front.webp",
+      "file": "twin-villa-dynamic-front.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/villas/"
+      ],
+      "alt": "4 bedroom twin villa with the Dynamic façade and a cyclist passing at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-4-bed-contemporary-front.webp",
+      "file": "villa-4-bed-contemporary-front.webp",
+      "type": "image/webp",
+      "pages": [
+        "/",
+        "/villas/"
+      ],
+      "alt": "4 bedroom standalone villa with the Contemporary façade and two-car carport at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/location-map-dubai.webp",
+      "file": "location-map-dubai.webp",
       "type": "image/webp",
       "pages": [
         "/",
         "/location/"
       ],
-      "alt": "Landscaped stream, lawns and planting between homes at The Grounds by Aldar, Dubai Silicon Oasis."
+      "alt": "Map of Dubai showing The Grounds by Aldar east of Nad Al Sheba, with Downtown, Business Bay, Haven, Athlon and The Wilds marked."
     },
     {
-      "url": "https://thegrounds.ae/assets/life-move-garden-walk.webp",
-      "file": "life-move-garden-walk.webp",
-      "type": "image/webp",
-      "pages": [
-        "/",
-        "/payment-plan/"
-      ],
-      "alt": "Garden walking path between homes at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/life-unwind-pool.webp",
-      "file": "life-unwind-pool.webp",
+      "url": "https://thegrounds.ae/assets/aldar-haven-community.webp",
+      "file": "aldar-haven-community.webp",
       "type": "image/webp",
       "pages": [
         "/"
       ],
-      "alt": "Pool and quiet outdoor seating at The Grounds by Aldar."
+      "alt": "Treehouse-style clubhouse among mature trees at Haven, Aldar’s first Dubai community."
     },
     {
-      "url": "https://thegrounds.ae/assets/life-gather-dining.webp",
-      "file": "life-gather-dining.webp",
-      "type": "image/webp",
-      "pages": [
-        "/",
-        "/villas/"
-      ],
-      "alt": "Outdoor dining and gathering space at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/life-play-stream.webp",
-      "file": "life-play-stream.webp",
-      "type": "image/webp",
-      "pages": [
-        "/",
-        "/townhouses/"
-      ],
-      "alt": "Family play area beside a stream at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/lifestyle-garden-yoga.webp",
-      "file": "lifestyle-garden-yoga.webp",
-      "type": "image/webp",
-      "pages": [
-        "/"
-      ],
-      "alt": "Outdoor yoga lawn in a garden at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/lifestyle-pottery-studio.webp",
-      "file": "lifestyle-pottery-studio.webp",
-      "type": "image/webp",
-      "pages": [
-        "/"
-      ],
-      "alt": "Pottery and craft studio for residents at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/community-library-lounge.webp",
-      "file": "community-library-lounge.webp",
-      "type": "image/webp",
-      "pages": [
-        "/"
-      ],
-      "alt": "Community library lounge with reading seats at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/hl-gym-garden-view.webp",
-      "file": "hl-gym-garden-view.webp",
-      "type": "image/webp",
-      "pages": [
-        "/"
-      ],
-      "alt": "Gym with a view over the gardens at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/hl-community-garden.webp",
-      "file": "hl-community-garden.webp",
-      "type": "image/webp",
-      "pages": [
-        "/",
-        "/villas/"
-      ],
-      "alt": "Shared community garden and planting beds at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/lifestyle-garden-lounge.webp",
-      "file": "lifestyle-garden-lounge.webp",
-      "type": "image/webp",
-      "pages": [
-        "/",
-        "/brochure/"
-      ],
-      "alt": "Shaded garden lounge between homes at The Grounds by Aldar."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/res-living-dining.webp",
-      "file": "res-living-dining.webp",
-      "type": "image/webp",
-      "pages": [
-        "/townhouses/"
-      ],
-      "alt": "Open-plan living and dining room in a townhouse at The Grounds by Aldar, Dubai Silicon Oasis, indicative render."
-    },
-    {
-      "url": "https://thegrounds.ae/assets/res-kitchen-dining.webp",
-      "file": "res-kitchen-dining.webp",
+      "url": "https://thegrounds.ae/assets/floor-plan-3-bed-townhouse-ground.webp",
+      "file": "floor-plan-3-bed-townhouse-ground.webp",
       "type": "image/webp",
       "pages": [
         "/townhouses/",
         "/floor-plans/"
       ],
-      "alt": "Open kitchen and dining space in a home at The Grounds by Aldar, indicative render."
+      "alt": "Ground floor plan of the 3 bedroom townhouse at The Grounds by Aldar: two-car parking, entrance, maid’s room, laundry, kitchen, dining, living and rear garden."
     },
     {
-      "url": "https://thegrounds.ae/assets/res-villa-dining-kitchen.webp",
-      "file": "res-villa-dining-kitchen.webp",
+      "url": "https://thegrounds.ae/assets/floor-plan-3-bed-townhouse-first.webp",
+      "file": "floor-plan-3-bed-townhouse-first.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/",
+        "/floor-plans/"
+      ],
+      "alt": "First floor plan of the 3 bedroom townhouse at The Grounds by Aldar: master bedroom with dresser, two bedrooms, lobby and bathrooms."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-4-bed-townhouse-ground.webp",
+      "file": "floor-plan-4-bed-townhouse-ground.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/",
+        "/floor-plans/"
+      ],
+      "alt": "Ground floor plan of the 4 bedroom townhouse at The Grounds by Aldar: two-car parking, entrance, storage, maid’s room, laundry, kitchen, dining and living room."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-4-bed-townhouse-first.webp",
+      "file": "floor-plan-4-bed-townhouse-first.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/",
+        "/floor-plans/"
+      ],
+      "alt": "First floor plan of the 4 bedroom townhouse at The Grounds by Aldar: master bedroom with walk-in wardrobe and bathroom, three bedrooms and bathrooms."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-dynamic-front-facade.webp",
+      "file": "townhouse-dynamic-front-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/",
+        "/price-list/"
+      ],
+      "alt": "Dynamic front façade of a row of townhouses with covered parking at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-dynamic-rear-facade.webp",
+      "file": "townhouse-dynamic-rear-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/"
+      ],
+      "alt": "Dynamic rear façade of townhouses with gardens and planting at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-longitudinal-front-facade.webp",
+      "file": "townhouse-longitudinal-front-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/"
+      ],
+      "alt": "Longitudinal front façade of townhouses with timber-toned columns at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-longitudinal-rear-facade.webp",
+      "file": "townhouse-longitudinal-rear-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/"
+      ],
+      "alt": "Longitudinal rear façade of townhouses with a family walking on the garden path at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-bold-front-facade.webp",
+      "file": "townhouse-bold-front-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/"
+      ],
+      "alt": "Bold front façade of townhouses in sand and white tones at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-bold-rear-facade.webp",
+      "file": "townhouse-bold-rear-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/"
+      ],
+      "alt": "Bold rear façade of townhouses with terracotta walls and white frames at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/townhouse-garden-terrace.webp",
+      "file": "townhouse-garden-terrace.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/"
+      ],
+      "alt": "Rear garden terrace of a townhouse with lounge seating, dining table and barbecue at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/interior-kitchen-dining.webp",
+      "file": "interior-kitchen-dining.webp",
+      "type": "image/webp",
+      "pages": [
+        "/townhouses/",
+        "/brochure/"
+      ],
+      "alt": "Kitchen island and dining table in the light interior scheme at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-4-bed-twin-villa-ground.webp",
+      "file": "floor-plan-4-bed-twin-villa-ground.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/floor-plans/"
+      ],
+      "alt": "Ground floor plan of the 4 bedroom twin villa pair at The Grounds by Aldar, with parking, maid’s room, kitchen, dining, living and wrap-around garden."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-4-bed-twin-villa-first.webp",
+      "file": "floor-plan-4-bed-twin-villa-first.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/floor-plans/"
+      ],
+      "alt": "First floor plan of the 4 bedroom twin villa pair at The Grounds by Aldar, with master suites, family rooms, bedrooms and balconies."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/twin-villa-longitudinal-front.webp",
+      "file": "twin-villa-longitudinal-front.webp",
       "type": "image/webp",
       "pages": [
         "/villas/"
       ],
-      "alt": "Open kitchen and dining room in a villa at The Grounds by Aldar, Dubai Silicon Oasis, indicative render."
+      "alt": "4 bedroom twin villa with the Longitudinal front façade at The Grounds by Aldar."
     },
     {
-      "url": "https://thegrounds.ae/assets/tab-amenities-yoga.webp",
-      "file": "tab-amenities-yoga.webp",
+      "url": "https://thegrounds.ae/assets/twin-villa-interlock-front.webp",
+      "file": "twin-villa-interlock-front.webp",
       "type": "image/webp",
       "pages": [
         "/villas/"
       ],
-      "alt": "Two residents doing yoga on a quiet garden deck at The Grounds by Aldar, indicative render."
+      "alt": "4 bedroom twin villa with the Interlock front façade at The Grounds by Aldar."
     },
     {
-      "url": "https://thegrounds.ae/assets/tab-community-garden.webp",
-      "file": "tab-community-garden.webp",
+      "url": "https://thegrounds.ae/assets/twin-villa-bold-front.webp",
+      "file": "twin-villa-bold-front.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "4 bedroom twin villa with the Bold front façade in sand tones at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/twin-villa-bold-rear-facade.webp",
+      "file": "twin-villa-bold-rear-facade.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Bold rear façade of a 4 bedroom twin villa with balconies over the garden at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/twin-villa-garden-evening.webp",
+      "file": "twin-villa-garden-evening.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Family relaxing in the rear garden of a twin villa in the evening at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-3-bed-villa-ground.webp",
+      "file": "floor-plan-3-bed-villa-ground.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/floor-plans/"
+      ],
+      "alt": "Ground floor plan of the 3 bedroom villa at The Grounds by Aldar: living, dining, kitchen, maid’s room, laundry and two-car parking in a garden plot."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-3-bed-villa-first.webp",
+      "file": "floor-plan-3-bed-villa-first.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/floor-plans/"
+      ],
+      "alt": "First floor plan of the 3 bedroom villa at The Grounds by Aldar: master bedroom with walk-in wardrobe, family room, two bedrooms and balcony."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-3-bed-elemental-front.webp",
+      "file": "villa-3-bed-elemental-front.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "3 bedroom villa with the Elemental front façade in warm sand stone at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-3-bed-elemental-rear.webp",
+      "file": "villa-3-bed-elemental-rear.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Rear of the 3 bedroom Elemental villa with balcony and garden terrace at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-3-bed-contemporary-rear.webp",
+      "file": "villa-3-bed-contemporary-rear.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Rear of the 3 bedroom Contemporary villa with garden lounge and dining terrace at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-4-bed-villa-ground.webp",
+      "file": "floor-plan-4-bed-villa-ground.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/floor-plans/"
+      ],
+      "alt": "Ground floor plan of the 4 bedroom villa at The Grounds by Aldar: living, dining, kitchen, ground-floor bedroom, maid’s room and two-car parking."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/floor-plan-4-bed-villa-first.webp",
+      "file": "floor-plan-4-bed-villa-first.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/floor-plans/"
+      ],
+      "alt": "First floor plan of the 4 bedroom villa at The Grounds by Aldar: upstairs living room, master suite with walk-in wardrobe, two bedrooms and balcony."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-4-bed-elemental-front.webp",
+      "file": "villa-4-bed-elemental-front.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "4 bedroom villa with the Elemental front façade and carport at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-4-bed-elemental-rear.webp",
+      "file": "villa-4-bed-elemental-rear.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Rear of the 4 bedroom Elemental villa with garden lounge and dining area at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-4-bed-contemporary-rear.webp",
+      "file": "villa-4-bed-contemporary-rear.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Rear of the 4 bedroom Contemporary villa with balcony, lawn and garden seating at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/villa-garden-fire-pit.webp",
+      "file": "villa-garden-fire-pit.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/"
+      ],
+      "alt": "Villa garden at dusk with a fire pit, sofa and dining table at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/interior-living-terrace.webp",
+      "file": "interior-living-terrace.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/brochure/"
+      ],
+      "alt": "Living room opening onto a shaded garden terrace at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/interior-master-bedroom.webp",
+      "file": "interior-master-bedroom.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/brochure/"
+      ],
+      "alt": "Master bedroom with a tall garden window and warm finishes at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/facade-materials-light.webp",
+      "file": "facade-materials-light.webp",
+      "type": "image/webp",
+      "pages": [
+        "/villas/",
+        "/brochure/"
+      ],
+      "alt": "Façade material board for The Grounds by Aldar: Soft Desert Layers, Warm Dune Textures, Golden Sunlight and Earthy Waves."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/running-track.webp",
+      "file": "running-track.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Runner on a red track beside the Vital House at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/vital-house-vitality-lounge.webp",
+      "file": "vital-house-vitality-lounge.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Friends sharing brunch in the vitality lounge overlooking the lawns at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/trails-plan.webp",
+      "file": "trails-plan.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Trails plan of The Grounds by Aldar showing the restorative, recreational and rugged trails, gateways and the ridge trail to the metro."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/cycling-plan.webp",
+      "file": "cycling-plan.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Cycling plan of The Grounds by Aldar: 5 km main loop, 6 km recreational tracks and links to Dubai’s 2040 cycle network."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/central-park-aerial.webp",
+      "file": "central-park-aerial.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Aerial view of the central park with pools, fountains and green terraces at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/padel-court.webp",
+      "file": "padel-court.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Player reaching for a shot on an outdoor racket court at The Grounds by Aldar, developer render."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/sports-courts-park-night.webp",
+      "file": "sports-courts-park-night.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Covered basketball courts, volleyball and a market lawn among trees at night at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/retail-promenade-evening.webp",
+      "file": "retail-promenade-evening.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Residents walking along a lit retail and café promenade in the evening at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/night-trails-park-aerial.webp",
+      "file": "night-trails-park-aerial.webp",
+      "type": "image/webp",
+      "pages": [
+        "/amenities/"
+      ],
+      "alt": "Aerial view of the lit park, courts and paths of the Night Trails at The Grounds by Aldar."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/masterplan-aerial.webp",
+      "file": "masterplan-aerial.webp",
+      "type": "image/webp",
+      "pages": [
+        "/masterplan/"
+      ],
+      "alt": "Top-down masterplan render of The Grounds by Aldar: curving streets of townhouses and villas around a central park, with the mixed-use district to the north."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/connectivity-plan.webp",
+      "file": "connectivity-plan.webp",
+      "type": "image/webp",
+      "pages": [
+        "/masterplan/",
+        "/location/"
+      ],
+      "alt": "Connectivity plan of The Grounds by Aldar: welcoming boulevards, 5-minute walking catchments, central park pedestrian links and the metro connection."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/landscape-zones-plan.webp",
+      "file": "landscape-zones-plan.webp",
+      "type": "image/webp",
+      "pages": [
+        "/masterplan/"
+      ],
+      "alt": "Landscape plan of The Grounds by Aldar: restorative heart in green, recreational ring in olive, rugged edge in brown and the Ridges in teal."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/phase-1-masterplan.webp",
+      "file": "phase-1-masterplan.webp",
+      "type": "image/webp",
+      "pages": [
+        "/masterplan/"
+      ],
+      "alt": "Aerial render of The Grounds by Aldar with Phase 1 highlighted in the south-east and future phases shaded."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/phase-1-arden-clusters.webp",
+      "file": "phase-1-arden-clusters.webp",
+      "type": "image/webp",
+      "pages": [
+        "/masterplan/"
+      ],
+      "alt": "Aerial render of Phase 1 at The Grounds by Aldar showing the Life Club, Arden 3B and Arden 1 clusters."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/metro-blue-line-map.webp",
+      "file": "metro-blue-line-map.webp",
       "type": "image/webp",
       "pages": [
         "/location/"
       ],
-      "alt": "Resident working at an outdoor table in a garden at The Grounds by Aldar, indicative render."
+      "alt": "Dubai Metro Blue Line map showing The Grounds by Aldar between Dubai International City 2 and 3, Dubai Silicon Oasis and Academic City stations."
     },
     {
-      "url": "https://thegrounds.ae/assets/home_banner-1600.webp",
-      "file": "home_banner-1600.webp",
+      "url": "https://thegrounds.ae/assets/interior-light-scheme.webp",
+      "file": "interior-light-scheme.webp",
       "type": "image/webp",
       "pages": [
-        "/price-list/"
+        "/brochure/"
       ],
-      "alt": "The Grounds by Aldar townhouses and villas among landscaped gardens in Dubai Silicon Oasis, indicative render."
+      "alt": "Light interior scheme board for The Grounds by Aldar: pale marble-look porcelain countertop, oak-look joinery laminate, beige porcelain floors and brushed nickel metalwork."
     },
     {
-      "url": "https://thegrounds.ae/assets/hl-garden-pavilions.webp",
-      "file": "hl-garden-pavilions.webp",
+      "url": "https://thegrounds.ae/assets/interior-dark-scheme.webp",
+      "file": "interior-dark-scheme.webp",
       "type": "image/webp",
       "pages": [
-        "/floor-plans/"
+        "/brochure/"
       ],
-      "alt": "Garden pavilions and outdoor space between homes at The Grounds by Aldar, indicative render."
+      "alt": "Dark interior scheme board for The Grounds by Aldar: veined grey stone-look porcelain countertop, dark timber-look joinery, taupe porcelain floors and brushed bronze metalwork."
+    },
+    {
+      "url": "https://thegrounds.ae/assets/facade-materials-dark.webp",
+      "file": "facade-materials-dark.webp",
+      "type": "image/webp",
+      "pages": [
+        "/brochure/"
+      ],
+      "alt": "Deeper façade palette for The Grounds by Aldar: Earth’s Veins, Bound by Nature, Stone and Whispers of Depth."
     },
     {
       "url": "https://thegrounds.ae/assets/hero-banner.mp4",

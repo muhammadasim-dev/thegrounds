@@ -1,10 +1,10 @@
 # The Grounds by Aldar (full)
 
-> Independent marketing site at thegrounds.ae for The Grounds by Aldar, a vitality-led master community in Dubai Silicon Oasis (DSO), developed by Aldar with Dubai Holding. Approximately 1,800 homes: 3 and 4 bed townhouses, twin villas and villas. Guide starting price AED 2.65M (3-bed townhouse). Expected sales launch December 2026.
+> Independent marketing site at thegrounds.ae for The Grounds by Aldar, Dubai’s first vitality community, developed by Aldar with Dubai Holding in Dubai’s eastern growth corridor. Masterplan of nearly 4 million sqm and almost 12,000 homes. Phase 1: 1,081 townhouses, twin villas and villas from AED 2,650,000, on a 60/40 payment plan with 5% down. Figures below are from Aldar’s Phase 1 launch brochure.
 
 ## About this site
 
-Static HTML site with local fonts and media (no hotlinked third-party assets). Google Tag Manager container GTM-KSW89QM7. Registration uses a modal form (full name, email, UAE phone +971, broker/buyer role, message); it does not reserve property.
+Static HTML site with local fonts and media (no hotlinked third-party assets). Google Tag Manager container GTM-KSW89QM7. Registration uses a modal form (full name, email, UAE phone +971, broker/buyer role, message); it does not reserve property. Images are developer renders from the brochure.
 
 ## IndexNow
 
@@ -26,69 +26,85 @@ Submissions should include HTML pages, both sitemaps, llms files, and primary im
 - https://thegrounds.ae/
 - https://thegrounds.ae/townhouses/
 - https://thegrounds.ae/villas/
+- https://thegrounds.ae/amenities/
+- https://thegrounds.ae/masterplan/
 - https://thegrounds.ae/location/
-- https://thegrounds.ae/brochure/
-- https://thegrounds.ae/floor-plans/
 - https://thegrounds.ae/price-list/
 - https://thegrounds.ae/payment-plan/
+- https://thegrounds.ae/brochure/
+- https://thegrounds.ae/floor-plans/
 
-## Guide prices (indicative)
+## Phase 1 prices (prices include white goods)
 
-| Home | Units | BUA | Plot | Guide from (AED) |
-|------|-------|-----|------|------------------|
-| 3-bedroom townhouse | 634 | 198 sqm (2,131 sq. ft.) | 150 sqm (1,615 sq. ft.) | 2,650,000 |
-| 4-bedroom townhouse | 312 | 245 sqm (2,637 sq. ft.) | 220 sqm (2,368 sq. ft.) | 3,400,000 |
-| 3-bedroom villa | 18 | 282 sqm (3,035 sq. ft.) | 322 sqm (3,466 sq. ft.) | 4,250,000 |
-| 4-bedroom twin villa | 96 | 300 sqm (3,229 sq. ft.) | 276 sqm (2,971 sq. ft.) | 4,500,000 |
-| 4-bedroom villa | 21 | 330 sqm (3,552 sq. ft.) | 368 sqm (3,961 sq. ft.) | 5,000,000 |
+| Home | Units | GSA | Plot | From (AED) | AED per sq. ft. (GSA) |
+|------|-------|-----|------|------------|-----------------------|
+| 3-bedroom townhouse | 634 | 2,121 sq. ft. (197.06 sqm) | 1,615 sq. ft. (150 sqm) | 2,650,000 | ~1,249 |
+| 4-bedroom townhouse | 312 | 2,642 sq. ft. (245.46 sqm) | 2,368 sq. ft. (220 sqm) | 3,400,000 | ~1,287 |
+| 4-bedroom twin villa | 96 | 3,232 sq. ft. (300.30 sqm) | 2,971 sq. ft. (276 sqm) | 4,500,000 | ~1,392 |
+| 3-bedroom villa | 18 | 3,039 sq. ft. (282.29 sqm) | 3,466 sq. ft. (322 sqm) | 4,250,000 | ~1,398 |
+| 4-bedroom villa | 21 | 3,553 sq. ft. (330.12 sqm) | 3,961 sq. ft. (368 sqm) | 5,000,000 | ~1,407 |
 
-Entry price per sq. ft.: about AED 1,250 (3-bedroom townhouse, about 2,131 sq. ft.). Areas are approximate built-up areas (BUA).
+Phase 1 total: 1,081 homes. Service charge: AED 5.97 per sq. ft. (AED 64.30 per sqm) in year 1, AED 6.09 per sq. ft. (AED 65.59 per sqm) in year 2.
 
-Service charge (quoted): AED 5.97 per sq. ft. in year 1, AED 6.09 per sq. ft. in year 2.
+## Payment plan
 
-## Payment plan (quoted ahead of launch)
+60/40 with a 5% down payment: 5% on booking, 55% during construction, 40% on handover. Instalment dates are set in the sale agreement. Dubai Land Department fee 4% of the price; Oqood registration fee applies.
 
-60/40 with a 5% down payment: 5% on booking, 55% during construction, 40% on handover. Exact schedule confirmed by Aldar in the sale agreement. No post-handover plan announced. Dubai Land Department fee generally 4% of the price; Oqood registration fee applies.
-
-| Home | Guide price | 5% booking | 55% construction | 40% handover |
-|------|-------------|------------|------------------|--------------|
+| Home | Price | 5% booking | 55% construction | 40% handover |
+|------|-------|------------|------------------|--------------|
 | 3-bedroom townhouse | AED 2,650,000 | AED 132,500 | AED 1,457,500 | AED 1,060,000 |
 | 4-bedroom townhouse | AED 3,400,000 | AED 170,000 | AED 1,870,000 | AED 1,360,000 |
-| 3-bedroom villa | AED 4,250,000 | AED 212,500 | AED 2,337,500 | AED 1,700,000 |
 | 4-bedroom twin villa | AED 4,500,000 | AED 225,000 | AED 2,475,000 | AED 1,800,000 |
+| 3-bedroom villa | AED 4,250,000 | AED 212,500 | AED 2,337,500 | AED 1,700,000 |
 | 4-bedroom villa | AED 5,000,000 | AED 250,000 | AED 2,750,000 | AED 2,000,000 |
 
-## Key facts
+## Destination facts
 
-- Developer: Aldar, in partnership with Dubai Holding
-- Location: Dubai Silicon Oasis (DSO), east Dubai, beside Dubai International Academic City; served by Al Ain Road and Sheikh Mohammed Bin Zayed Road; Dubai Metro Blue Line Silicon Oasis station scheduled for 9 September 2029
-- Homes: about 1,800 townhouses, twin villas and standalone villas
-- Expected sales launch: first week of December 2026
-- Indicated completion: Q2 2030
-- Amenities (quoted): hospital, 2 schools, 60+ retail and F&B outlets, central green park, neighbourhood parks, skate parks, 18 km of walking tracks, 12 km of cycle tracks, sports courts, games and social spaces, climbing walls, 2 signature clubhouses, gym, pool, spinning room, meditation spaces, social and work spaces, dining, night trails, moon gardens
+- Developer: Aldar, in partnership with Dubai Holding; Aldar’s largest Dubai development
+- Masterplan: nearly 4 million sqm; almost 12,000 homes across all phases (later phases add apartments and commercial uses)
+- Gross development value: AED 34 billion; infrastructure investment AED 3.7 billion
+- More than 680,000 sqm of parks, open spaces and green corridors
+- 71,000 sqm GFA of Grade A offices; 60+ retail outlets; 2 schools; 10,000 sqm hospital; mosques
+- Landscape zones: the Restorative Heart, the Recreational Neighbourhoods, the Active Edge, the Ridges
+- Sustainability targets: LEED Gold for Communities, Fitwel 3-star
+- Phase 1: south-east of the masterplan, Arden 1 and Arden 3B clusters beside the Life Club
+
+## Location
+
+- Sheikh Zayed bin Hamdan Al Nahyan Street (D54), opposite Nad Al Sheba, east Dubai
+- Direct access from Al Awir Road and Dubai to Al Ain Road
+- Planned Dubai Metro Blue Line station, Dubai International City 2 and 3, about 5 minutes (400 m) on foot
+- Drive times: Dubai Silicon Oasis 5 min, Dubai International Academic City 5 min, Business Bay 20 min, Dubai Mall 20 min, Dubai Creek Harbour 20 min, IMG Worlds 20 min, Downtown Dubai 25 min, DXB 25 min, Global Village 25 min
+- Eastern corridor: around 6,500 companies, 75,000 workers, AED 114 billion of wider-area investment
+- AED 80 billion Dubai wastewater programme: Warsan plant to 800,000 m³ a day by 2029, 75 km of tunnels, over 100 pumping stations replaced
+
+## Amenities
+
+- Vital House: movement (gym, movement studio, spinning room, mobility zone), recovery (calm room, meditation space, recovery lounge, decompression area) and connection (vitality lounge, juice bar, co-working lounge)
+- Life Club: the Living Room, Family and Youth (teen room, family activity room), the Community Kitchen, lagoon-style pools and sun decks; beside Arden 1 and Arden 3B
+- Trails: Restorative 4 km, Recreational 6 km, Rugged 8 km (18 km in all); cycling 11 km (5 km main loop plus 6 km recreational tracks)
+- Sports courts: multi-use games areas, basketball, pickleball and sand volleyball; pétanque, table tennis, outdoor chess; outdoor fitness
+- Adventure: mini skate trails, planned skate park, rock climbing, mini mountain bike trail
+- Children: nature playgrounds, dry wadi and water discovery, sensory play, outdoor nature lab
+- Night Trails: the Wadi Journey, the Sensory Path, the Children’s Journey, the Moon Garden
+
+## Homes and design
+
+- Townhouse and twin villa façade styles: Dynamic, Interlock, Bold, Longitudinal
+- Standalone villa façade styles: Contemporary, Elemental
+- Façades derived from earthy tones and natural textures, in a light and a deeper scheme
+- Interior schemes: Light (pale marble-look porcelain, oak-look joinery, brushed nickel) and Dark (grey stone-look porcelain, deeper timber-look joinery, brushed bronze)
+- Every plan: maid’s room, laundry, powder room, two-car parking, private garden; 4-bedroom villa adds a ground-floor bedroom and upstairs living room; twin villa and 3-bedroom villa add a family room
 
 ## Media catalog
 
-Structured JSON: https://thegrounds.ae/images-map.json
+Structured JSON with every image, alt text and page: https://thegrounds.ae/images-map.json
 
-### Raster (WebP)
-
-- home_banner.webp (community hero and OG image)
-- grounds-landscape-stream.webp: landscape and water
-- community-library-lounge.webp: library lounge
-- life-gather-dining.webp, life-move-garden-walk.webp, life-play-stream.webp, life-unwind-pool.webp: vitality pillars
-- lifestyle-garden-lounge.webp, lifestyle-garden-yoga.webp, lifestyle-pottery-studio.webp: lifestyle amenities
-- hl-community-garden.webp, hl-garden-pavilions.webp, hl-gym-garden-view.webp: highlights
-- tab-amenities-yoga.webp, tab-community-garden.webp: amenity tabs
-- res-living-dining.webp, res-kitchen-dining.webp, res-villa-dining-kitchen.webp: indicative interiors / floor plans
-
-### Vector (SVG)
-
-- park.svg, masterplan.svg, townhouses.svg, villas.svg, hero.svg, favicon.svg
-
-### Video
-
-- hero-banner.mp4: homepage hero (poster: home_banner.webp)
+- hero-banner.mp4: homepage hero video (poster: hero-poster.webp)
+- Façade renders: townhouse-*-facade.webp, twin-villa-*.webp, villa-3-bed-*.webp, villa-4-bed-*.webp
+- Floor plans: floor-plan-{3-bed-townhouse,4-bed-townhouse,4-bed-twin-villa,3-bed-villa,4-bed-villa}-{ground,first}.webp
+- Community: vital-house-*.webp, life-club-*.webp, masterplan-*.webp, phase-1-*.webp, *-plan.webp, location-map-dubai.webp, metro-blue-line-map.webp
+- Interiors: interior-*.webp; palettes: facade-materials-light.webp, facade-materials-dark.webp
 
 ## Canonical domain
 

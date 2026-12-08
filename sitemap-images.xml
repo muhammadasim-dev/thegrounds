@@ -4,51 +4,126 @@
   <url>
     <loc>https://thegrounds.ae/</loc>
     <image:image><image:loc>https://thegrounds.ae/assets/hero-poster.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/grounds-landscape-stream.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-move-garden-walk.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-unwind-pool.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-gather-dining.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-play-stream.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/lifestyle-garden-yoga.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/lifestyle-pottery-studio.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/community-library-lounge.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/hl-gym-garden-view.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/hl-community-garden.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/lifestyle-garden-lounge.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/life-club-aerial-dusk.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/cycling-past-townhouses.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/recovery-yoga-studio.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/nature-park-walk.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/connection-friends-park.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/play-scooters-school.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/night-trails-boardwalk.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/vital-house-aerial-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/masterplan-aerial-oblique.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-interlock-front-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-dynamic-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-4-bed-contemporary-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/location-map-dubai.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/aldar-haven-community.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/townhouses/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/res-living-dining.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/res-kitchen-dining.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-play-stream.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-interlock-front-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-townhouse-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-townhouse-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-townhouse-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-townhouse-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-dynamic-front-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-dynamic-rear-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-longitudinal-front-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-longitudinal-rear-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-bold-front-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-bold-rear-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-garden-terrace.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-kitchen-dining.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/villas/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/res-villa-dining-kitchen.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/hl-community-garden.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/tab-amenities-yoga.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-gather-dining.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-4-bed-contemporary-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-twin-villa-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-twin-villa-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-longitudinal-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-interlock-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-dynamic-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-bold-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-bold-rear-facade.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/twin-villa-garden-evening.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-villa-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-villa-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-3-bed-elemental-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-3-bed-elemental-rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-3-bed-contemporary-rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-villa-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-villa-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-4-bed-elemental-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-4-bed-elemental-rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-4-bed-contemporary-rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/villa-garden-fire-pit.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-living-terrace.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-master-bedroom.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/facade-materials-light.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thegrounds.ae/amenities/</loc>
+    <image:image><image:loc>https://thegrounds.ae/assets/vital-house-aerial-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/running-track.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/recovery-yoga-studio.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/vital-house-vitality-lounge.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/life-club-aerial-dusk.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/trails-plan.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/cycling-plan.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/cycling-past-townhouses.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/central-park-aerial.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/padel-court.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/sports-courts-park-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/retail-promenade-evening.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/play-scooters-school.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/night-trails-park-aerial.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://thegrounds.ae/masterplan/</loc>
+    <image:image><image:loc>https://thegrounds.ae/assets/masterplan-aerial.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/masterplan-aerial-oblique.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/connectivity-plan.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/landscape-zones-plan.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/phase-1-masterplan.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/phase-1-arden-clusters.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/location/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/grounds-landscape-stream.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/tab-community-garden.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/location-map-dubai.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/metro-blue-line-map.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/connectivity-plan.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/price-list/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/home_banner-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/townhouse-dynamic-front-facade.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/payment-plan/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/life-move-garden-walk.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/cycling-past-townhouses.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/brochure/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/lifestyle-garden-lounge.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/life-club-aerial-dusk.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/vital-house-aerial-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-light-scheme.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-dark-scheme.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-kitchen-dining.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-living-terrace.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/interior-master-bedroom.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/facade-materials-light.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/facade-materials-dark.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://thegrounds.ae/floor-plans/</loc>
-    <image:image><image:loc>https://thegrounds.ae/assets/res-kitchen-dining.webp</image:loc></image:image>
-    <image:image><image:loc>https://thegrounds.ae/assets/hl-garden-pavilions.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-townhouse-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-townhouse-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-townhouse-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-townhouse-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-twin-villa-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-twin-villa-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-villa-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-3-bed-villa-first.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-villa-ground.webp</image:loc></image:image>
+    <image:image><image:loc>https://thegrounds.ae/assets/floor-plan-4-bed-villa-first.webp</image:loc></image:image>
   </url>
 </urlset>
