@@ -41,7 +41,7 @@ LASTMOD: dict[str, dict] = json.loads(LASTMOD_FILE.read_text()) if LASTMOD_FILE.
 # path -> page config. Order = sitemap / nav order.
 PAGES: dict[str, dict] = {
     "": {
-        "title": "The Grounds by Aldar | Villas near Dubai Silicon Oasis",
+        "title": "The Grounds by Aldar, Dubai | Townhouses and Villas",
         "description": "The Grounds by Aldar, Dubai’s first vitality community near Dubai Silicon Oasis: 1,081 Phase 1 townhouses and villas from AED 2.65M, 60/40 payment plan.",
         "og_image": "assets/life-club-aerial-dusk.webp",
         "og_alt": "Aerial view of the Life Club, pools and homes at The Grounds by Aldar at dusk, with the Dubai skyline beyond",
@@ -90,8 +90,8 @@ PAGES: dict[str, dict] = {
         "blurb": "A 4 million sqm masterplan with almost 12,000 homes, schools, a hospital and offices.",
     },
     "location/": {
-        "title": "The Grounds by Aldar Location | D54 near Dubai Silicon Oasis",
-        "description": "Where is The Grounds by Aldar? On D54 opposite Nad Al Sheba, 5 minutes from Dubai Silicon Oasis, with a planned Blue Line metro station.",
+        "title": "The Grounds by Aldar Location Map | D54, Dubai",
+        "description": "The Grounds by Aldar location map: D54 opposite Nad Al Sheba, 5 minutes from Dubai Silicon Oasis. See drive times, access roads and the planned metro.",
         "preload": "assets/location-map-dubai.webp",
         "og_image": "assets/location-map-dubai.webp",
         "og_alt": "Map of Dubai showing The Grounds by Aldar east of Nad Al Sheba, near Dubai Silicon Oasis",
@@ -128,7 +128,7 @@ PAGES: dict[str, dict] = {
         "blurb": "The Grounds by Aldar launch brochure, sent as a PDF when you register.",
     },
     "floor-plans/": {
-        "title": "The Grounds by Aldar Floor Plans | Townhouses and Villas",
+        "title": "The Grounds by Aldar Floor Plans | 3 and 4 Bed Layouts",
         "description": "The Grounds by Aldar floor plans: ground and first floor layouts for the 3 and 4 bed townhouses, 4 bed twin villa and 3 and 4 bed villas, with room lists.",
         "preload": "assets/floor-plan-3-bed-townhouse-ground.webp",
         "og_image": "assets/floor-plan-4-bed-villa-ground.webp",
@@ -634,6 +634,25 @@ def audit(docs: dict[str, str]) -> int:
     spoke_kw = ["brochure", "floor plan", "payment plan", "price list"]
     if any(k in PAGES[""]["title"].lower() for k in spoke_kw):
         print("! pillar title contains a spoke keyword"); problems += 1
+    # each topic has one owner: no other page may use it in a title, H1 or H2
+    owners = {"brochure": "brochure/", "floor plan": "floor-plans/", "payment plan": "payment-plan/",
+              "price list": "price-list/", "masterplan": "masterplan/", "location": "location/",
+              "amenities": "amenities/"}
+    seen_q: dict[str, str] = {}
+    for p, doc in docs.items():
+        if PAGES[p].get("noindex"):
+            continue
+        heads = [PAGES[p]["title"]] + [strip_tags(h) for h in re.findall(r"<h[12]\b.*?</h[12]>", doc, re.S)]
+        for kw, owner in owners.items():
+            for h in heads:
+                if p != owner and kw in h.lower():
+                    print(f"! cannibalisation: /{p} uses '{kw}' (owned by /{owner}) in: {h}"); problems += 1
+        for q, _ in extract_faqs(doc):
+            if q.lower() in seen_q:
+                print(f"! duplicate FAQ on /{seen_q[q.lower()]} and /{p}: {q}"); problems += 1
+            seen_q[q.lower()] = p
+        if p and not re.search(r'<p\b[^>]*>(?:(?!</p>).)*<a href="\.\./">', doc, re.S):
+            print(f"! /{p} has no body link to the home page"); problems += 1
     titles = [c["title"] for c in PAGES.values()]
     if len(set(titles)) != len(titles):
         print("! duplicate titles"); problems += 1

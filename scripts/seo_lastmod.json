@@ -1,43 +1,43 @@
 {
   "/": {
-    "hash": "58ddca0b35cb198e",
+    "hash": "2b2492f211cdc172",
     "date": "2026-12-24"
   },
   "/townhouses/": {
-    "hash": "b3b8cd803519210b",
-    "date": "2026-12-08"
+    "hash": "ed2baf1d5a53b64d",
+    "date": "2026-12-24"
   },
   "/villas/": {
-    "hash": "d64fbd798835b7f2",
-    "date": "2026-12-08"
+    "hash": "34166ebf5bb193ea",
+    "date": "2026-12-24"
   },
   "/amenities/": {
-    "hash": "1fb39d112cc8b7c3",
+    "hash": "d8e089552871cd8d",
     "date": "2026-12-24"
   },
   "/masterplan/": {
-    "hash": "e9529be3f568c83e",
+    "hash": "9398005c63384d02",
     "date": "2026-12-24"
   },
   "/location/": {
-    "hash": "00b0dbc9f0fa3cd4",
-    "date": "2026-12-08"
+    "hash": "7f7923d0e6ec25e7",
+    "date": "2026-12-24"
   },
   "/price-list/": {
-    "hash": "387ce2b6af9080e5",
+    "hash": "d014bc7003ada49b",
     "date": "2026-12-24"
   },
   "/payment-plan/": {
-    "hash": "1ebaa0c40a5b0bd3",
+    "hash": "aa80bf8f9edae799",
     "date": "2026-12-24"
   },
   "/brochure/": {
-    "hash": "78e5639a60fa1d67",
-    "date": "2026-12-08"
+    "hash": "5e25f331003045c9",
+    "date": "2026-12-24"
   },
   "/floor-plans/": {
-    "hash": "ae3720f25507bc51",
-    "date": "2026-12-08"
+    "hash": "9130d00cd8dda76c",
+    "date": "2026-12-24"
   },
   "/privacy-policy/": {
     "hash": "16e3c93c23d692d8",
