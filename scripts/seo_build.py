@@ -42,22 +42,22 @@ LASTMOD: dict[str, dict] = json.loads(LASTMOD_FILE.read_text()) if LASTMOD_FILE.
 PAGES: dict[str, dict] = {
     "": {
         "title": "The Grounds by Aldar, Dubai | Townhouses and Villas",
-        "description": "The Grounds by Aldar, Dubai’s first vitality community near Dubai Silicon Oasis: 1,081 Phase 1 townhouses and villas from AED 2.65M, 60/40 payment plan.",
+        "description": "The Grounds by Aldar, Dubai’s first vitality community near Dubai Silicon Oasis: 1,081 Phase 1 townhouses and villas from AED 2.9M, 60/40 payment plan.",
         "og_image": "assets/life-club-aerial-dusk.webp",
         "og_alt": "Aerial view of the Life Club, pools and homes at The Grounds by Aldar at dusk, with the Dubai skyline beyond",
         "crumb": None,
-        "blurb": "Dubai’s first vitality community by Aldar and Dubai Holding, near Dubai Silicon Oasis. Townhouses and villas from AED 2.65M.",
+        "blurb": "Dubai’s first vitality community by Aldar and Dubai Holding, near Dubai Silicon Oasis. Townhouses and villas from AED 2.9M.",
         "preload": "assets/hero-poster.webp",
     },
     "townhouses/": {
-        "title": "The Grounds by Aldar Townhouses | 3 and 4 Bed from AED 2.65M",
-        "description": "Townhouses at The Grounds by Aldar: 3 bed of 2,121 sq. ft. from AED 2.65M and 4 bed of 2,642 sq. ft. from AED 3.4M, with floor plans.",
+        "title": "The Grounds by Aldar Townhouses | 3 and 4 Bed from AED 2.9M",
+        "description": "Townhouses at The Grounds by Aldar: 3 bed of 2,121 sq. ft. from AED 2.9M and 4 bed of 2,642 sq. ft. from AED 3.4M, with floor plans.",
         "preload": "assets/townhouse-interlock-front-facade.webp",
         "og_image": "assets/townhouse-interlock-front-facade.webp",
         "og_alt": "Interlock front façade of townhouses with covered parking at The Grounds by Aldar",
         "crumb": "Townhouses",
         "nav": "Townhouses",
-        "blurb": "946 three and four bedroom townhouses in Phase 1, from AED 2.65M.",
+        "blurb": "946 three and four bedroom townhouses in Phase 1, from AED 2.9M.",
     },
     "villas/": {
         "title": "The Grounds by Aldar Villas | Twin and Standalone from 4.25M",
@@ -100,14 +100,14 @@ PAGES: dict[str, dict] = {
         "blurb": "On D54 opposite Nad Al Sheba, 5 minutes from Dubai Silicon Oasis, with a planned Blue Line station.",
     },
     "price-list/": {
-        "title": "The Grounds by Aldar Price List | From AED 2.65M",
-        "description": "The Grounds by Aldar price list: AED 2.65M for a 3 bed townhouse to AED 5M for a 4 bed villa, with sizes, plots, unit counts and service charges.",
+        "title": "The Grounds by Aldar Price List | From AED 2.9M",
+        "description": "The Grounds by Aldar price list: AED 2.9M for a 3 bed townhouse to AED 5M for a 4 bed villa, with sizes, plots, unit counts and service charges.",
         "preload": "assets/townhouse-dynamic-front-facade.webp",
         "og_image": "assets/townhouse-dynamic-front-facade.webp",
         "og_alt": "Dynamic front façade of townhouses at The Grounds by Aldar",
         "crumb": "Price list",
         "nav": "Price list",
-        "blurb": "Phase 1 starting prices from AED 2.65M, inclusive of white goods.",
+        "blurb": "Phase 1 starting prices from AED 2.9M, inclusive of white goods.",
     },
     "payment-plan/": {
         "title": "The Grounds by Aldar Payment Plan | 60/40, 5% Down",
@@ -280,7 +280,7 @@ def build_schema(path: str, cfg: dict, faqs: list[tuple[str, str]]) -> list[str]
                      {"@type": "PropertyValue", "name": "Units in Phase 1", "value": units},
                      {"@type": "PropertyValue", "name": "Starting price (AED)", "value": price}]}
                 for n, bd, sq, plot, units, price in (
-                    ("3-bedroom townhouse", 3, 2121, 1615, 634, 2650000),
+                    ("3-bedroom townhouse", 3, 2121, 1615, 634, 2900000),
                     ("4-bedroom townhouse", 4, 2642, 2368, 312, 3400000),
                     ("4-bedroom twin villa", 4, 3232, 2971, 96, 4500000),
                     ("3-bedroom villa", 3, 3039, 3466, 18, 4250000),
@@ -291,7 +291,7 @@ def build_schema(path: str, cfg: dict, faqs: list[tuple[str, str]]) -> list[str]
                 {"@type": "PropertyValue", "name": "Masterplan area", "value": "Nearly 4 million sqm"},
                 {"@type": "PropertyValue", "name": "Homes in the masterplan", "value": "Almost 12,000"},
                 {"@type": "PropertyValue", "name": "Homes in Phase 1", "value": "1,081"},
-                {"@type": "PropertyValue", "name": "Starting price", "value": "AED 2,650,000"},
+                {"@type": "PropertyValue", "name": "Starting price", "value": "AED 2,900,000"},
                 {"@type": "PropertyValue", "name": "Payment plan", "value": "60/40 with 5% down payment"},
                 {"@type": "PropertyValue", "name": "Estimated handover", "value": "Q1 2031"},
                 {"@type": "PropertyValue", "name": "Service charge", "value": "AED 5.97 per sq. ft. (year 1), AED 6.09 per sq. ft. (year 2)"},

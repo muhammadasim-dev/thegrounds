@@ -99,7 +99,7 @@ Checked: live site against the repo, status codes and redirects, Lighthouse, sch
 
 ## Still open
 
-0. **Prices:** confirm whether AED 2.65M is still on sale. If not, update the price tables, titles and descriptions to the current list.
+0. **Prices:** 3-bedroom townhouse moved from AED 2.65M to AED 2.9M on 24 December 2026 (first homes sold). Confirm availability and prices for the other four home types.
 
 1. **Vercel environment variables** for the thegrounds project, using the same names as offplanproject.ae: `RESEND_API_KEY`, `RESEND_FROM` and `LEAD_TO_EMAIL` (the inbox; with the Resend sandbox sender it must be the Resend login email). These are required for the inbox email. Optionally add `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. Until then, leads go to Salesforce only.
 2. **Privacy policy entity:** add the operating company name, RERA ORN and a contact email once confirmed.

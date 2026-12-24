@@ -1,6 +1,6 @@
 # The Grounds by Aldar (full)
 
-> Independent marketing site at thegrounds.ae for The Grounds by Aldar, Dubai’s first vitality community, developed by Aldar with Dubai Holding in Dubai’s eastern growth corridor. Masterplan of nearly 4 million sqm and almost 12,000 homes. Phase 1: 1,081 townhouses, twin villas and villas from AED 2,650,000, on a 60/40 payment plan with 5% down. Figures below are from Aldar’s Phase 1 launch brochure.
+> Independent marketing site at thegrounds.ae for The Grounds by Aldar, Dubai’s first vitality community, developed by Aldar with Dubai Holding in Dubai’s eastern growth corridor. Masterplan of nearly 4 million sqm and almost 12,000 homes. Phase 1: 1,081 townhouses, twin villas and villas from AED 2,900,000, on a 60/40 payment plan with 5% down. Figures below are from Aldar’s Phase 1 launch brochure.
 
 ## About this site
 
@@ -38,13 +38,13 @@ Submissions should include HTML pages, both sitemaps, llms files, and primary im
 
 | Home | Units | GSA | Plot | From (AED) | AED per sq. ft. (GSA) |
 |------|-------|-----|------|------------|-----------------------|
-| 3-bedroom townhouse | 634 | 2,121 sq. ft. (197.06 sqm) | 1,615 sq. ft. (150 sqm) | 2,650,000 | ~1,249 |
+| 3-bedroom townhouse | 634 | 2,121 sq. ft. (197.06 sqm) | 1,615 sq. ft. (150 sqm) | 2,900,000 | ~1,367 |
 | 4-bedroom townhouse | 312 | 2,642 sq. ft. (245.46 sqm) | 2,368 sq. ft. (220 sqm) | 3,400,000 | ~1,287 |
 | 4-bedroom twin villa | 96 | 3,232 sq. ft. (300.30 sqm) | 2,971 sq. ft. (276 sqm) | 4,500,000 | ~1,392 |
 | 3-bedroom villa | 18 | 3,039 sq. ft. (282.29 sqm) | 3,466 sq. ft. (322 sqm) | 4,250,000 | ~1,398 |
 | 4-bedroom villa | 21 | 3,553 sq. ft. (330.12 sqm) | 3,961 sq. ft. (368 sqm) | 5,000,000 | ~1,407 |
 
-These are launch brochure prices. Aldar’s project page showed prices from AED 2.9M on 24 December 2026.
+The 3-bedroom townhouse price was updated on 24 December 2026, after the first homes at the AED 2.65 million launch price sold. Other prices are from the launch brochure.
 
 Phase 1 total: 1,081 homes. Service charge: AED 5.97 per sq. ft. (AED 64.30 per sqm) in year 1, AED 6.09 per sq. ft. (AED 65.59 per sqm) in year 2.
 
@@ -54,7 +54,7 @@ Phase 1 total: 1,081 homes. Service charge: AED 5.97 per sq. ft. (AED 64.30 per 
 
 | Home | Price | 5% booking | 55% construction | 40% handover |
 |------|-------|------------|------------------|--------------|
-| 3-bedroom townhouse | AED 2,650,000 | AED 132,500 | AED 1,457,500 | AED 1,060,000 |
+| 3-bedroom townhouse | AED 2,900,000 | AED 145,000 | AED 1,595,000 | AED 1,160,000 |
 | 4-bedroom townhouse | AED 3,400,000 | AED 170,000 | AED 1,870,000 | AED 1,360,000 |
 | 4-bedroom twin villa | AED 4,500,000 | AED 225,000 | AED 2,475,000 | AED 1,800,000 |
 | 3-bedroom villa | AED 4,250,000 | AED 212,500 | AED 2,337,500 | AED 1,700,000 |
