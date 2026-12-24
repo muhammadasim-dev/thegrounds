@@ -2,7 +2,7 @@
 
 > Dubai’s first vitality community, by Aldar with Dubai Holding, on Sheikh Zayed bin Hamdan Al Nahyan Street (D54) opposite Nad Al Sheba, 5 minutes from Dubai Silicon Oasis. Independent site for the Phase 1 townhouses and villas: 1,081 homes from AED 2.65M, 60/40 payment plan with 5% down.
 
-Figures are taken from Aldar’s Phase 1 launch brochure. Availability and the final price of each home are confirmed in the sale agreement. Register interest via the popup form on any page; it does not reserve a home.
+Figures are taken from Aldar’s Phase 1 launch brochure. Aldar’s project page (checked 24 December 2026) gives an estimated handover of Q1 2031 and prices from AED 2.9M. Availability and the final price of each home are confirmed in the sale agreement. Register interest via the popup form on any page; it does not reserve a home.
 
 ## Pages
 
@@ -21,6 +21,6 @@ Figures are taken from Aldar’s Phase 1 launch brochure. Availability and the f
 
 - [Sitemap index](https://thegrounds.ae/sitemap-index.xml): Entry point listing page and image sitemaps.
 - [Page sitemap](https://thegrounds.ae/sitemap.xml): HTML URLs for the site.
-- [Image sitemap](https://thegrounds.ae/sitemap-images.xml): Images with titles and captions per page.
+- [Image sitemap](https://thegrounds.ae/sitemap-images.xml): Images shown on each page.
 - [Image map JSON](https://thegrounds.ae/images-map.json): Machine-readable media catalog (URLs, alt text, page associations).
 - [LLM full guide](https://thegrounds.ae/llms-full.txt): Extended facts, tables and IndexNow details.

@@ -44,11 +44,13 @@ Submissions should include HTML pages, both sitemaps, llms files, and primary im
 | 3-bedroom villa | 18 | 3,039 sq. ft. (282.29 sqm) | 3,466 sq. ft. (322 sqm) | 4,250,000 | ~1,398 |
 | 4-bedroom villa | 21 | 3,553 sq. ft. (330.12 sqm) | 3,961 sq. ft. (368 sqm) | 5,000,000 | ~1,407 |
 
+These are launch brochure prices. Aldar’s project page showed prices from AED 2.9M on 24 December 2026.
+
 Phase 1 total: 1,081 homes. Service charge: AED 5.97 per sq. ft. (AED 64.30 per sqm) in year 1, AED 6.09 per sq. ft. (AED 65.59 per sqm) in year 2.
 
 ## Payment plan
 
-60/40 with a 5% down payment: 5% on booking, 55% during construction, 40% on handover. Instalment dates are set in the sale agreement. Dubai Land Department fee 4% of the price; Oqood registration fee applies.
+60/40 with a 5% down payment: 5% on booking, 55% during construction, 40% on handover. Estimated handover: Q1 2031 (Aldar project page, checked 24 December 2026). Instalment dates are set in the sale agreement. Dubai Land Department fee 4% of the price; Oqood registration fee applies.
 
 | Home | Price | 5% booking | 55% construction | 40% handover |
 |------|-------|------------|------------------|--------------|
@@ -61,7 +63,7 @@ Phase 1 total: 1,081 homes. Service charge: AED 5.97 per sq. ft. (AED 64.30 per 
 ## Destination facts
 
 - Developer: Aldar, in partnership with Dubai Holding; Aldar’s largest Dubai development
-- Masterplan: nearly 4 million sqm; almost 12,000 homes across all phases (later phases add apartments and commercial uses)
+- Masterplan: nearly 4 million sqm; almost 12,000 homes across all phases (later phases add one and two-bedroom apartments and commercial uses)
 - Gross development value: AED 34 billion; infrastructure investment AED 3.7 billion
 - More than 680,000 sqm of parks, open spaces and green corridors
 - 71,000 sqm GFA of Grade A offices; 60+ retail outlets; 2 schools; 10,000 sqm hospital; mosques
@@ -80,6 +82,7 @@ Phase 1 total: 1,081 homes. Service charge: AED 5.97 per sq. ft. (AED 64.30 per 
 
 ## Amenities
 
+- Phase 1: Life Club, cluster clubhouse, retail centre, mosque and parks with outdoor play areas. The Vital House is planned for a later phase.
 - Vital House: movement (gym, movement studio, spinning room, mobility zone), recovery (calm room, meditation space, recovery lounge, decompression area) and connection (vitality lounge, juice bar, co-working lounge)
 - Life Club: the Living Room, Family and Youth (teen room, family activity room), the Community Kitchen, lagoon-style pools and sun decks; beside Arden 1 and Arden 3B
 - Trails: Restorative 4 km, Recreational 6 km, Rugged 8 km (18 km in all); cycling 11 km (5 km main loop plus 6 km recreational tracks)

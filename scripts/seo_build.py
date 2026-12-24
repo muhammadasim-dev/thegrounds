@@ -21,6 +21,7 @@ The pillar title never carries a spoke keyword; spokes lead with their document 
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import json
 import pathlib
@@ -34,6 +35,8 @@ BRAND = "The Grounds by Aldar"
 GTM_ID = "GTM-KSW89QM7"
 INDEXNOW_KEY = "95e171fb8d6144fe8e148624938d73c3"
 TODAY = dt.date.today().isoformat()
+LASTMOD_FILE = ROOT / "scripts" / "seo_lastmod.json"
+LASTMOD: dict[str, dict] = json.loads(LASTMOD_FILE.read_text()) if LASTMOD_FILE.exists() else {}
 
 # path -> page config. Order = sitemap / nav order.
 PAGES: dict[str, dict] = {
@@ -108,7 +111,7 @@ PAGES: dict[str, dict] = {
     },
     "payment-plan/": {
         "title": "The Grounds by Aldar Payment Plan | 60/40, 5% Down",
-        "description": "The Grounds by Aldar payment plan: 60/40 with a 5% down payment. Worked amounts for each home, plus the 4% DLD fee and service charges.",
+        "description": "The Grounds by Aldar payment plan: 60/40 with a 5% down payment. Handover estimated for Q1 2031. Worked amounts for each home, plus the 4% DLD fee.",
         "preload": "assets/cycling-past-townhouses.webp",
         "og_image": "assets/cycling-past-townhouses.webp",
         "og_alt": "Cyclists on the main loop past townhouses at The Grounds by Aldar",
@@ -185,6 +188,29 @@ def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
 
+def touch_lastmod(path: str, cfg: dict, body: str) -> str:
+    """Date the page's visible copy, title or description last really changed.
+
+    Keeps sitemap lastmod, schema dateModified and the footer date honest: a rebuild
+    with no content change leaves them alone.
+    """
+    main = body[body.find("<main"):body.find("</main>")]
+    digest = hashlib.sha256((cfg["title"] + cfg["description"] + strip_tags(main)).encode()).hexdigest()[:16]
+    entry = LASTMOD.get("/" + path)
+    if not entry or entry["hash"] != digest:
+        entry = LASTMOD["/" + path] = {"hash": digest, "date": TODAY}
+    return entry["date"]
+
+
+def lastmod(path: str) -> str:
+    return LASTMOD["/" + path]["date"]
+
+
+def asset_version(rel: str) -> str:
+    """css/js URL with a content hash, so vercel.json can cache it for a year."""
+    return rel + "?v=" + hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()[:10]
+
+
 def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
@@ -226,6 +252,7 @@ def build_schema(path: str, cfg: dict, faqs: list[tuple[str, str]]) -> list[str]
             "name": BRAND,
             "alternateName": ["The Grounds Dubai", "The Grounds Aldar", "The Grounds Dubai Silicon Oasis"],
             "slogan": "Dubai’s first vitality community",
+            "sameAs": ["https://www.aldar.com/properties/en/thegrounds"],
             "description": cfg["description"],
             "url": url,
             "image": [f"{BASE}/assets/{i}" for i in (
@@ -266,6 +293,7 @@ def build_schema(path: str, cfg: dict, faqs: list[tuple[str, str]]) -> list[str]
                 {"@type": "PropertyValue", "name": "Homes in Phase 1", "value": "1,081"},
                 {"@type": "PropertyValue", "name": "Starting price", "value": "AED 2,650,000"},
                 {"@type": "PropertyValue", "name": "Payment plan", "value": "60/40 with 5% down payment"},
+                {"@type": "PropertyValue", "name": "Estimated handover", "value": "Q1 2031"},
                 {"@type": "PropertyValue", "name": "Service charge", "value": "AED 5.97 per sq. ft. (year 1), AED 6.09 per sq. ft. (year 2)"},
                 {"@type": "PropertyValue", "name": "Gross development value", "value": "AED 34 billion"},
                 {"@type": "PropertyValue", "name": "Sustainability targets", "value": "LEED Gold for Communities and Fitwel 3-star (targeted)"},
@@ -285,11 +313,30 @@ def build_schema(path: str, cfg: dict, faqs: list[tuple[str, str]]) -> list[str]
         blocks.append({
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
+            "@id": f"{url}#breadcrumb",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": BRAND, "item": f"{BASE}/"},
                 {"@type": "ListItem", "position": 2, "name": cfg["crumb"], "item": url},
             ],
         })
+    size = webp_size(ROOT / cfg["og_image"]) or (1200, 630)
+    page = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": f"{url}#webpage",
+        "url": url,
+        "name": cfg["title"],
+        "description": cfg["description"],
+        "inLanguage": "en-AE",
+        "dateModified": lastmod(path),
+        "isPartOf": {"@id": f"{BASE}/#website"},
+        "about": {"@id": f"{BASE}/#residence"},
+        "primaryImageOfPage": {"@type": "ImageObject", "url": f"{BASE}/{cfg['og_image']}",
+                               "width": size[0], "height": size[1], "caption": cfg["og_alt"]},
+    }
+    if path:
+        page["breadcrumb"] = {"@id": f"{url}#breadcrumb"}
+    blocks.append(page)
     if faqs:
         blocks.append({
             "@context": "https://schema.org",
@@ -333,6 +380,8 @@ def build_head(path: str, cfg: dict, faqs) -> str:
         f'  <meta name="indexnow" content="{INDEXNOW_KEY}">',
         f'  <link rel="describedby" href="{BASE}/llms.txt">',
         f'  <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">',
+        '  <link rel="icon" href="/favicon.ico" sizes="48x48">',
+        '  <link rel="apple-touch-icon" href="/apple-touch-icon.png">',
     ]
     if cfg.get("preload"):
         extra = ""
@@ -341,7 +390,7 @@ def build_head(path: str, cfg: dict, faqs) -> str:
             extra = f' imagesrcset="{srcset}" imagesizes="{cfg["preload_sizes"]}"'
         lines.append(f'  <link rel="preload" as="image" href="{p}{cfg["preload"]}"{extra} fetchpriority="high">')
     lines += [
-        f'  <link rel="stylesheet" href="{p}css/styles.css">',
+        '  <link rel="stylesheet" href="' + p + asset_version("css/styles.css") + '">',
         "  <script>",
         "    window.dataLayer = window.dataLayer || [];",
         "    function gtag(){dataLayer.push(arguments);}",
@@ -397,7 +446,7 @@ def build_footer(path: str, cfg: dict) -> str:
       <div>
         <strong>{BRAND}</strong>
         <p>{cfg['blurb']}</p>
-        <p class="footer-legal">Independent marketing site for {BRAND}. Figures are taken from Aldar’s Phase 1 launch brochure; availability, final prices and dates are confirmed in the sale agreement. Images are developer renders. Last reviewed {dt.date.fromisoformat(TODAY).strftime('%-d %B %Y')}. <a href="{p}privacy-policy/">Privacy policy</a>.</p>
+        <p class="footer-legal">Independent marketing site for {BRAND}. Figures are taken from Aldar’s Phase 1 launch brochure and project page; availability, final prices and dates are confirmed in the sale agreement. Images are developer renders. Last reviewed {dt.date.fromisoformat(lastmod(path)).strftime('%-d %B %Y')}. <a href="{p}privacy-policy/">Privacy policy</a>.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
 {chr(10).join(links)}
@@ -463,6 +512,7 @@ def build_page(path: str, cfg: dict) -> str:
     doc = f.read_text(encoding="utf-8")
     body = doc[doc.index("<body"):]
     faqs = extract_faqs(body)
+    touch_lastmod(path, cfg, body)
     doc = re.sub(r"<head>.*?</head>", lambda _: build_head(path, cfg, faqs), doc, count=1, flags=re.S)
     doc = re.sub(r'<header class="site-header".*?</header>', lambda _: build_header(path), doc, count=1, flags=re.S)
     doc = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: build_footer(path, cfg), doc, count=1, flags=re.S)
@@ -470,6 +520,7 @@ def build_page(path: str, cfg: dict) -> str:
         doc = re.sub(r'<(p|nav) class="crumbs".*?</\1>', lambda _: build_crumbs(path, cfg), doc, count=1, flags=re.S)
     doc = fix_images(doc, path)
     doc = fix_tables(doc)
+    doc = re.sub(r'src="((?:\.\./)*)js/main\.js[^"]*"', lambda m: 'src="' + m.group(1) + asset_version("js/main.js") + '"', doc)
     f.write_text(doc, encoding="utf-8")
     return doc
 
@@ -495,8 +546,9 @@ def page_images(path: str, doc: str) -> list[tuple[str, str]]:
 
 
 def write_discovery(docs: dict[str, str]) -> None:
+    newest = max(lastmod(p) for p in PAGES)
     urls = "\n".join(
-        f"  <url><loc>{BASE}/{p}</loc><lastmod>{TODAY}</lastmod></url>" for p in PAGES if not PAGES[p].get("noindex")
+        f"  <url><loc>{BASE}/{p}</loc><lastmod>{lastmod(p)}</lastmod></url>" for p in PAGES if not PAGES[p].get("noindex")
     )
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -528,7 +580,7 @@ def write_discovery(docs: dict[str, str]) -> None:
                        "pages": ["/"], "alt": "Homepage hero video for The Grounds by Aldar"})
     (ROOT / "images-map.json").write_text(json.dumps({
         "site": BASE,
-        "updated": TODAY,
+        "updated": newest,
         "sitemaps": {"index": f"{BASE}/sitemap-index.xml", "pages": f"{BASE}/sitemap.xml",
                      "images": f"{BASE}/sitemap-images.xml"},
         "media": media_list,
@@ -537,8 +589,8 @@ def write_discovery(docs: dict[str, str]) -> None:
     (ROOT / "sitemap-index.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f"  <sitemap><loc>{BASE}/sitemap.xml</loc><lastmod>{TODAY}</lastmod></sitemap>\n"
-        f"  <sitemap><loc>{BASE}/sitemap-images.xml</loc><lastmod>{TODAY}</lastmod></sitemap>\n"
+        f"  <sitemap><loc>{BASE}/sitemap.xml</loc><lastmod>{newest}</lastmod></sitemap>\n"
+        f"  <sitemap><loc>{BASE}/sitemap-images.xml</loc><lastmod>{newest}</lastmod></sitemap>\n"
         "</sitemapindex>\n",
         encoding="utf-8",
     )
@@ -593,6 +645,10 @@ def audit(docs: dict[str, str]) -> int:
 
 def main() -> None:
     docs = {p: build_page(p, cfg) for p, cfg in PAGES.items()}
+    LASTMOD_FILE.write_text(json.dumps(LASTMOD, indent=2) + "\n")
+    not_found = ROOT / "404.html"
+    not_found.write_text(re.sub(r'href="/css/styles\.css[^"]*"', 'href="/' + asset_version("css/styles.css") + '"',
+                                not_found.read_text(encoding="utf-8")), encoding="utf-8")
     write_discovery(docs)
     problems = audit(docs)
     print(f"\n{len(docs)} pages built, {problems} audit flag(s).")

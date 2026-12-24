@@ -75,10 +75,34 @@ Fixed gaps: "the grounds aldar" and "aldar the grounds" variants (home FAQ; pric
 
 Not covered on purpose: rental yield and ROI figures (none published, none invented); reviews.
 
+## Full audit (24 December 2026)
+
+Checked: live site against the repo, status codes and redirects, Lighthouse, schema, internal links, sitemaps, copy, competitor pages and Aldar's project page (https://www.aldar.com/properties/en/thegrounds).
+
+**Healthy:** all 11 pages return 200; http, www and non-slash URLs redirect; live mobile Lighthouse before the changes was 98 (home) and 100 (price list) for performance, 100 for SEO. GA4 page views fire. The domain has a Google site verification DNS record.
+
+**Fixed:**
+
+| Finding | Fix |
+|---|---|
+| Site said no handover date was published | Q1 2031 estimate from Aldar's page on home, payment plan, masterplan, schema and llms files |
+| Vital House read as if it came with Phase 1 | Marked as a later phase; Phase 1 amenities FAQ added |
+| Aldar's page now shows prices from AED 2.9M | Dated note and FAQ on the price list, and in the home FAQ. Brochure table and titles unchanged, see open items |
+| No WebPage schema or link to the official project page | WebPage with `dateModified` on every page; `sameAs` to Aldar on the Residence |
+| Every rebuild stamped all pages as changed today | Dates now move only when page copy, title or description changes (`scripts/seo_lastmod.json`, commit it) |
+| Brass label text failed WCAG contrast (4.31:1) | Darker `--brass-deep`; Lighthouse accessibility 96 to 100 |
+| CSS and JS revalidated on every page view | Content-hashed URLs, cached for a year |
+| No favicon.ico or Apple touch icon | Added both |
+| Form text said the project is in Dubai Silicon Oasis | Now "near" |
+
+**Left alone:** smaller mobile images (the CSS crop needs the full 1100 px on phones). Instalment dates quoted by a broker site (June 2027 to June 2030), because Aldar's page does not show them.
+
 ## Still open
+
+0. **Prices:** confirm whether AED 2.65M is still on sale. If not, update the price tables, titles and descriptions to the current list.
 
 1. **Vercel environment variables** for the thegrounds project, using the same names as offplanproject.ae: `RESEND_API_KEY`, `RESEND_FROM` and `LEAD_TO_EMAIL` (the inbox; with the Resend sandbox sender it must be the Resend login email). These are required for the inbox email. Optionally add `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. Until then, leads go to Salesforce only.
 2. **Privacy policy entity:** add the operating company name, RERA ORN and a contact email once confirmed.
 3. **Done 8 December 2026:** official brochure data is live (see below). Deploy, then run IndexNow so the two new URLs and the corrected pages are recrawled.
-4. **Search Console and Bing Webmaster Tools:** verify the domain, submit `sitemap-index.xml` and request indexing for the 10 URLs.
+4. **Search Console and Bing Webmaster Tools:** a Google verification DNS record exists; confirm access, then submit `sitemap-index.xml` and request indexing for the 10 URLs.
 5. **GTM:** if any tag used the `enquire_phone` variable, update it. Point conversion tags at `generate_lead`.

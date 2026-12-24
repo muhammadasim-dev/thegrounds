@@ -102,7 +102,7 @@ document.documentElement.classList.add("js");
   }
 
   var defaultMessage =
-    "I\u2019d like details on The Grounds by Aldar in Dubai Silicon Oasis.";
+    "I\u2019d like details on The Grounds by Aldar near Dubai Silicon Oasis.";
 
   function mountEnquireModal() {
     if (document.querySelector("[data-enquire-modal]")) return;
@@ -115,7 +115,7 @@ document.documentElement.classList.add("js");
       '<div class="enquire-modal__panel" role="dialog" aria-modal="true" aria-labelledby="enquire-modal-title">' +
       '<button type="button" class="enquire-modal__close" data-enquire-close aria-label="Close">×</button>' +
       '<p class="enquire-modal__eyebrow">Register interest</p>' +
-      '<h2 class="enquire-modal__title" id="enquire-modal-title">The Grounds in Dubai Silicon Oasis.</h2>' +
+      '<h2 class="enquire-modal__title" id="enquire-modal-title">The Grounds, near Dubai Silicon Oasis.</h2>' +
       '<p class="enquire-modal__lede">Share your details and we will follow up with project updates, availability, and next steps.</p>' +
       '<form data-enquire action="#" method="post">' +
       '<div data-form-fields class="enquire-modal__fields">' +
